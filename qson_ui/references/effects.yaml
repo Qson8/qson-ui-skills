@@ -4,7 +4,7 @@
 effects:
   - id: popup-sheets
     category: popup
-    name_zh: 6种高级弹窗交互
+    name_zh: 7种高级弹窗交互
     name_en: Premium Popup Sheets
     keywords: [弹窗, 弹层, 高级弹窗, popup, modal, bottom sheet, 玻璃面板, 毛玻璃, 圆环进度, 刻度尺, 照片抽屉, 翻面凭证, 下拉展开, 半屏联动, 汇总联动]
     patterns: [frosted-glass-sheet, ring-progress-sheet, tick-ruler-sheet, photo-drawer-sheet, flip-voucher, pull-down-reveal, half-sheet-linked]
@@ -12,8 +12,9 @@ effects:
     status: verified-demo
     source: "西瓜同学《App和小程序的高级交互》第13集, 2026-10-07, https://weixin.qq.com/sph/AYgiXHDvGP; 第20集补收半屏联动 2026-11-17, https://www.douyin.com/video/7708983103909399834 （明示值: 打开 500ms / 模式切换 450ms）"
     skill: qson_ui_popup
-    demo: "~/workspace/your_files/popup-sheets-demo/index.html"
+    demo: "qson_ui_popup/demo/index.html"
     added: 2026-11-01
+    last-reviewed: 2026-12-11
   - id: app-layouts
     category: layout
     name_zh: 高级审美布局
@@ -25,17 +26,21 @@ effects:
     source: "西瓜同学《高级交互》第3集 2026-09-02 + 第12集 2026-09-28, 抖音合集"
     skill: qson_ui_layout
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: card-button-interactions
     category: cards
     name_zh: 卡片与按钮交互
     name_en: Card Button Interactions
-    keywords: [卡片, 按钮, 定点起源, 甩动翻页, 列表转网格, 筛选重排, 倾斜视差, 长按, 多选, card, button, tilt, fling]
-    patterns: [pop-origin, commit-button, fling-carousel, layout-shift, filter-relayout, tilt-parallax, peek-longpress, select-mode]
+    keywords: [卡片, 按钮, 定点起源, 甩动翻页, 列表转网格, 筛选重排, 倾斜视差, 长按, 多选, card, button, tilt, fling, 扇形菜单, 长按扇形菜单]
+    patterns: [pop-origin, commit-button, fling-carousel, layout-shift, filter-relayout, tilt-parallax, peek-longpress, select-mode, fan-menu]
     platforms: [flutter, web, miniprogram]
     status: draft
     source: "西瓜同学《高级交互》第4集, 2026-09-05, https://www.douyin.com/video/7681882195920833801"
     skill: qson_ui_cards
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: feedback-motion
     category: feedback
     name_zh: 高级提示动效
@@ -47,17 +52,21 @@ effects:
     source: "西瓜同学《高级交互》第6集, 2026-09-12, https://www.douyin.com/video/7684496623849737523; 第20集补收 2 式 2026-11-17, https://www.douyin.com/video/7708983103909399834"
     skill: qson_ui_feedback
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: interaction-components
     category: components
     name_zh: 交互组件
     name_en: Interaction Components
-    keywords: [组件, 搜索框展开, 图标变形, 步进器, 顶栏收起, 进度展开, 刻度调节, 分步选择, 数据联动, component, morph, stepper, 预设联动, 滑杆联动, 重置]
-    patterns: [circle-to-field, plus-panel, button-chain, path-morph, tab-indicator, stepper-button, inline-expand, collapsing-bar, progress-expand, ruler-adjust, step-picker, data-linkage, preset-link]
+    keywords: [组件, 搜索框展开, 图标变形, 步进器, 顶栏收起, 进度展开, 刻度调节, 分步选择, 数据联动, component, morph, stepper, 预设联动, 滑杆联动, 重置, 点阵进度, 点阵]
+    patterns: [circle-to-field, plus-panel, button-chain, path-morph, tab-indicator, stepper-button, inline-expand, collapsing-bar, progress-expand, ruler-adjust, step-picker, data-linkage, preset-link, dot-matrix-progress]
     platforms: [flutter, web, miniprogram]
     status: draft
     source: "西瓜同学《高级交互》第10集 2026-09-23 + 第16集 2026-10-17, 抖音合集 (circular-reveal 机制正主在 qson_ui_transitions, list-to-grid 正主在 qson_ui_cards); 第20集补收预设联动 2026-11-17, https://www.douyin.com/video/7708983103909399834 （明示值: 滑杆移动 350ms）"
     skill: qson_ui_components
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: transitions-and-gestures
     category: transitions
     name_zh: 转场与手势
@@ -69,6 +78,8 @@ effects:
     source: "西瓜同学《高级交互》第14集 2026-10-11 + 第15集 2026-10-15, 抖音合集; 第20集补收 2 式 2026-11-17, https://www.douyin.com/video/7708983103909399834 （明示值: 展开 700ms / 归位 520ms / 露出 84px / 阈值 42px / 移除 320ms）; 短耳兔AI《5个AI交互动效提示词复制就能直接用》2026-11-20 补收 2 式, https://www.douyin.com/video/7710091675955370354 （时长视频未明示, 为本库建议值）"
     skill: qson_ui_transitions
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: dashboard
     category: dashboard
     name_zh: Dashboard 风格、导航与布局交互
@@ -80,6 +91,8 @@ effects:
     source: "西瓜同学《Dashboard高级设计与交互》第1-9集（页面仅显示月日）, 抖音合集"
     skill: qson_ui_dashboard
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: animated-icons
     category: micro
     name_zh: 动态图标
@@ -91,6 +104,8 @@ effects:
     source: "西瓜同学《Skill实战》第17集（页面显示 9月24日）, 抖音合集"
     skill: qson_ui_micro
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: web-interactions
     category: web
     name_zh: Web 高级交互 10 种
@@ -102,6 +117,8 @@ effects:
     source: "西瓜同学《Skill实战》第19集（页面显示 10月6日）, 抖音合集; 短耳兔AI《5个AI交互动效提示词复制就能直接用》2026-11-20 补收 2 式, https://www.douyin.com/video/7710091675955370354 （倾斜上限 4 度为视频明示, 其余时长为本库建议值）"
     skill: qson_ui_web
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: apple-style-principles
     category: principles
     name_zh: Apple 式审美原则
@@ -113,6 +130,8 @@ effects:
     source: "西瓜同学《Skill实战》第20集（10月22日）+ 第21集（页面显示 6天前）, 抖音合集"
     skill: qson_ui_principles
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
   - id: loading-states
     category: loading
     name_zh: 加载状态三式
@@ -124,6 +143,8 @@ effects:
     source: "BeiYu 北煜《动廊图鉴》第1集, 2026-11-05, https://www.douyin.com/video/7704635591618514227 （明示值: 扫光 1500ms 循环 / 进度 600ms 缓动 / 模糊 14px→清晰 700ms）"
     skill: qson_ui_loading
     added: 2026-11-06
+    last-reviewed: 2026-12-11
+    demo: null
   - id: liquid-glass
     category: glass
     name_zh: 液态玻璃（真折射）
@@ -135,6 +156,8 @@ effects:
     source: "画心人 LiquidGlass-Pack v2.0 (MIT), 配套视频《液态玻璃第二期: 真折射+四个控件》, 源包参数原值: strength 48 / chroma 12 / band 60 / blur 1.2 / 白边 1.5px, 弹簧 k300 ζ0.5 等; Qson 2026-11-11 令改造收录; 短耳兔AI《5个AI交互动效提示词复制就能直接用》2026-11-20 补收选中胶囊, https://www.douyin.com/video/7710091675955370354 （时长视频未明示, 弹簧 k300 ζ0.5 为本库建议值）"
     skill: qson_ui_glass
     added: 2026-11-11
+    last-reviewed: 2026-12-11
+    demo: null
   - id: ai-ui-workflow
     category: workflow
     name_zh: AI 做 UI 工作流
@@ -146,3 +169,18 @@ effects:
     source: "西瓜同学《Skill实战》第1/2/16/18集精看 + 21集目录, 抖音合集; 浩兰德《Codex新手必装的6个神级插件》工具条, 小红书 2026-10-08"
     skill: qson_ui_workflow
     added: 2026-11-01
+    last-reviewed: 2026-12-11
+    demo: null
+  - id: calendar-labels
+    category: calendar
+    name_zh: 日历格子标签
+    name_en: Calendar Cell Labels
+    keywords: [日历, 农历, 吉日, 日历标签, 打卡日历, 冥想打卡, 事件标签, 周数, calendar, lunar]
+    patterns: [lunar-week-grid, lucky-red-dot, event-short-label, one-dot-one-label, checkin-day-mark]
+    platforms: [flutter, web, miniprogram]
+    status: draft
+    source: "KoiDay 3.13 日历吉日标签（2026-12-11 Yet 落地评估）+ 一念禅打卡日历 + Yet 倒数日 App 日历视图（2026-12-11 主聊拆解 9 张宣传图）"
+    skill: qson_ui_calendar
+    added: 2026-12-11
+    last-reviewed: 2026-12-11
+    demo: null

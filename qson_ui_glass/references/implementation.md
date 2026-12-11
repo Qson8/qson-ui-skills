@@ -2,6 +2,13 @@
 
 管线与参数均按源包 LiquidGlass-Pack v2.0 原值（作者画心人，MIT）；着色器源码全文见同目录 `glass.frag` / `glass.vert`，可直接用于 Three.js / 原生 WebGL。源包另附零依赖 React 组件（LiquidGlassCanvas + useSpring + 四控件），本文件记其结构与关键数值，组件源码以源包为准（Qson 本机路径 `/Users/son/Downloads/LiquidGlass-Pack-v2`）。
 
+## 原生路线（iOS 26 系统 Liquid Glass，2026-12-11 补收）
+
+- 路线分工：本文件其余部分是 WebGL 着色器路线，定位为 **Web／Flutter fallback**；原生 iOS 26 优先用系统材质，不必自绘着色器。完整规则（API、regular-clear 选型表、层级禁令）见 SKILL.md“原生路线”一节，此处只记与实现直接相关的三条：
+- 层级禁令（HIG Materials，规范 §6）：玻璃只上功能层（Tab 栏、工具栏、侧边栏、导航栏、弹窗、浮动操作按钮），不许上内容层（列表、卡片、图片容器、整页背景、滚动内容）。玻璃卡片 GlassCard 仅 Web／展示用。
+- SwiftUI 入口：`.glassEffect()`（regular 胶囊形默认）、`GlassEffectContainer(spacing:)`（多块玻璃须成组）、`.glassEffectID`（变形）、`.interactive()`；系统标准组件重编即自动带玻璃，不必重写。
+- 兼容键 `UIDesignRequiresCompatibility` 只作临时过渡；据 Apple 文档，27 SDK 构建起该键失效（多方二次来源一致，HIG 原文未逐字比对）。不要围绕它做计划。
+
 ## 渲染管线（WebGL 1）
 
 1. 背景先画到离屏 canvas（图片 / 渐变 / 动态绘制 / DOM 截图均可），每帧上传为纹理。
@@ -67,4 +74,4 @@
 
 - Web / React：直接用源包组件或按上表自接着色器。
 - Flutter：路线是 FragmentShader（FragmentProgram 加载同一份 GLSL 思路改写）+ 背景纹理截图喂入，或退而求其次用 BackdropFilter 做毛玻璃占位——后者按本条纪律只能算占位、不算液态玻璃。此路线本库未验证，用前先做小样验帧率。
-- 原生 iOS 26 有系统级 Liquid Glass 材质，系统控件优先用原生，不必自绘着色器（常识口径，非源包内容）。
+- 原生 iOS 26：优先用系统 Liquid Glass 材质，规则见本文件顶部“原生路线”一节与 SKILL.md“原生路线”一节；系统控件优先用原生，不必自绘着色器。层级禁令（功能层 only）同样适用，自绘路线不得绕过。

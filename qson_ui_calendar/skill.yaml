@@ -1,0 +1,5 @@
+name: qson_ui_calendar
+title: "qson-ui-calendar - 日历格子标签"
+description: "qson-ui-calendar: 日历 calendar 农历 吉日 日历标签 打卡日历 冥想打卡 事件标签 周数 lunar, 日历格子里同时放农历、吉日点、事件标签与打卡标记的排布与上限规则。"
+category: Work and knowledge
+include_in_prompt: false

@@ -10,7 +10,7 @@
 
 - Keep any timing or size the source video did not verify labelled as a recommended value.
 
-# 01 弹窗类 - 6种高级弹窗交互 Popup Sheets
+# 01 弹窗类 - 7种高级弹窗交互 Popup Sheets
 
 分类：popup / 弹窗、弹层、Bottom Sheet、Modal
 关键词：弹窗交互动画、高级弹窗、玻璃面板、圆环进度、刻度尺、照片抽屉、翻面凭证、下拉展开、毛玻璃、底部弹层、半屏联动、汇总联动、模式切换
